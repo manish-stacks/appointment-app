@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "specialty": "Cardiologist",
+    "experience": 12,
+    "rating": 4.8,
+    "fee": 150,
+    "about": "Experienced cardiologist with expertise in preventive care and cardiac interventions.",
+    "image": "https://i.pravatar.cc/150?img=1",
+    "availableSlots": [
+      "09:00 AM",
+      "10:00 AM",
+      "02:00 PM",
+      "03:30 PM",
+      "04:00 PM"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Michael Chen",
+    "specialty": "Dentist",
+    "experience": 8,
+    "rating": 4.6,
+    "fee": 100,
+    "about": "Skilled dentist specializing in cosmetic and restorative dentistry.",
+    "image": "https://i.pravatar.cc/150?img=2",
+    "availableSlots": [
+      "08:00 AM",
+      "09:30 AM",
+      "11:00 AM",
+      "03:00 PM",
+      "05:00 PM"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Emily Rodriguez",
+    "specialty": "Neurologist",
+    "experience": 15,
+    "rating": 4.9,
+    "fee": 200,
+    "about": "Expert neurologist with special focus on migraine and neurological disorders.",
+    "image": "https://i.pravatar.cc/150?img=3",
+    "availableSlots": [
+      "10:00 AM",
+      "11:30 AM",
+      "01:00 PM",
+      "02:30 PM",
+      "04:00 PM"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dr. James Wilson",
+    "specialty": "Orthopedic",
+    "experience": 14,
+    "rating": 4.7,
+    "fee": 180,
+    "about": "Orthopedic specialist with expertise in sports medicine and joint replacement.",
+    "image": "https://i.pravatar.cc/150?img=4",
+    "availableSlots": [
+      "09:00 AM",
+      "10:30 AM",
+      "01:30 PM",
+      "03:00 PM",
+      "04:30 PM"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Dr. Lisa Anderson",
+    "specialty": "Dermatologist",
+    "experience": 10,
+    "rating": 4.5,
+    "fee": 120,
+    "about": "Dermatology specialist treating skin conditions and providing cosmetic treatments.",
+    "image": "https://i.pravatar.cc/150?img=5",
+    "availableSlots": [
+      "08:30 AM",
+      "10:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "03:30 PM"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Robert Taylor",
+    "specialty": "Cardiologist",
+    "experience": 16,
+    "rating": 4.9,
+    "fee": 170,
+    "about": "Senior cardiologist with extensive experience in heart disease treatment.",
+    "image": "https://i.pravatar.cc/150?img=6",
+    "availableSlots": [
+      "09:30 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "02:30 PM",
+      "04:00 PM"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dr. Patricia Lee",
+    "specialty": "Dentist",
+    "experience": 11,
+    "rating": 4.8,
+    "fee": 110,
+    "about": "Expert in dental implants and advanced teeth restoration procedures.",
+    "image": "https://i.pravatar.cc/150?img=7",
+    "availableSlots": [
+      "08:00 AM",
+      "09:30 AM",
+      "11:00 AM",
+      "02:30 PM",
+      "04:00 PM"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Dr. David Kumar",
+    "specialty": "Orthopedic",
+    "experience": 9,
+    "rating": 4.6,
+    "fee": 160,
+    "about": "Orthopedic surgeon specializing in arthroscopic and minimally invasive surgeries.",
+    "image": "https://i.pravatar.cc/150?img=8",
+    "availableSlots": [
+      "09:00 AM",
+      "10:30 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "04:30 PM"
+    ]
+  }
+]
